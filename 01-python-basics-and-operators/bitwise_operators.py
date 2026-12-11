@@ -1,0 +1,5 @@
+print(6 & 2)
+print(6 | 2)
+print(6 ^ 2)
+print(6 << 1)
+print(6 >> 1)
