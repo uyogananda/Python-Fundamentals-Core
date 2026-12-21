@@ -9,10 +9,6 @@ while b!=0:
 print(a)
 
 
-
-
-
-n=int(input("Enter no :"))
 for i in range(1,11):
     for j in range(1,11):
         print(i*j, end = "\t")

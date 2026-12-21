@@ -17,9 +17,9 @@ for product,quantity in cart.items():
 print("Total Bill :-",total)
 
 if total>1000:
-    print("Discount is Applied [25%] ")
+    print("Discount is Applied [5%] ")
 
-    discount=total*0.25
+    discount=total*0.05
     total=total-discount
 
 print(total)

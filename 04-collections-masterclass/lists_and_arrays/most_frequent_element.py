@@ -10,7 +10,3 @@ for num in s:
         mostfreq=num
 print(mostfreq)
 
-
-
-
- 

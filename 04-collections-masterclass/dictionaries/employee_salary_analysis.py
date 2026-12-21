@@ -29,10 +29,3 @@ print("Lowest salary :",low_s,emp_info[low_s])
 print("Average salary :",avg)
 print("Unique salary :",unique_s)
 print("Duplicate salary :",dup_s)
-
-
-
-
-
-
-

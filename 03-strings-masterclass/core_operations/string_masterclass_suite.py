@@ -3,25 +3,19 @@ Python is easy to learn.
 I love Python 123!"""
 
 
-# --------------------------------
 # 1. Word count
-# --------------------------------
 
 words = text.split()
 
 print("1. Word count:", len(words))
 
 
-# --------------------------------
 # 2. Character count
-# --------------------------------
 
 print("2. Character count:", len(text))
 
 
-# --------------------------------
 # 3. Character frequency
-# --------------------------------
 
 char_frequency = {}
 
@@ -34,9 +28,7 @@ for ch, count in char_frequency.items():
     print(repr(ch), ":", count)
 
 
-# --------------------------------
 # 4. Word frequency
-# --------------------------------
 
 word_frequency = {}
 
@@ -54,9 +46,7 @@ for word, count in word_frequency.items():
     print(word, ":", count)
 
 
-# --------------------------------
 # 5. Most frequent word
-# --------------------------------
 
 most_frequent_word = max(
     word_frequency,
@@ -66,9 +56,7 @@ most_frequent_word = max(
 print("\n5. Most frequent word:", most_frequent_word)
 
 
-# --------------------------------
 # 6. Most frequent character
-# --------------------------------
 
 # Ignore spaces and newlines
 filtered_chars = {}
@@ -87,9 +75,7 @@ most_frequent_char = max(
 print("6. Most frequent character:", repr(most_frequent_char))
 
 
-# --------------------------------
 # 7. Longest word
-# --------------------------------
 
 clean_words = []
 
@@ -105,18 +91,14 @@ longest_word = max(clean_words, key=len)
 print("7. Longest word:", longest_word)
 
 
-# --------------------------------
 # 8. Shortest word
-# --------------------------------
 
 shortest_word = min(clean_words, key=len)
 
 print("8. Shortest word:", shortest_word)
 
 
-# --------------------------------
 # 9. Palindrome words
-# --------------------------------
 
 palindromes = []
 
@@ -131,9 +113,7 @@ for word in clean_words:
 print("9. Palindrome words:", palindromes)
 
 
-# --------------------------------
 # 10. Duplicate words
-# --------------------------------
 
 duplicates = []
 
@@ -145,9 +125,7 @@ for word, count in word_frequency.items():
 print("10. Duplicate words:", duplicates)
 
 
-# --------------------------------
 # 11. Numbers
-# --------------------------------
 
 numbers = []
 current = ""
@@ -169,9 +147,7 @@ if current:
 print("11. Numbers:", numbers)
 
 
-# --------------------------------
 # 12. Special characters
-# --------------------------------
 
 special_characters = []
 
@@ -183,9 +159,7 @@ for ch in text:
 print("12. Special characters:", special_characters)
 
 
-# --------------------------------
 # 13. Uppercase count
-# --------------------------------
 
 uppercase_count = 0
 
@@ -197,9 +171,7 @@ for ch in text:
 print("13. Uppercase count:", uppercase_count)
 
 
-# --------------------------------
 # 14. Lowercase count
-# --------------------------------
 
 lowercase_count = 0
 
@@ -211,9 +183,8 @@ for ch in text:
 print("14. Lowercase count:", lowercase_count)
 
 
-# --------------------------------
+
 # 15. Unicode values
-# --------------------------------
 
 print("\n15. Unicode values:")
 
@@ -223,9 +194,8 @@ for ch in text:
         print(repr(ch), "->", ord(ch))
 
 
-# --------------------------------
+
 # 16. UTF-8 byte size
-# --------------------------------
 
 utf8_data = text.encode("utf-8")
 
@@ -261,9 +231,9 @@ text.split()
 text.strip()
 text.lower()
 text.upper()
-text.replace()
-text.find()
-text.count()
+text.replace("Python","PYTHON")
+text.find("python")
+text.count("Python")
 
 # Slicing
 text[::-1]

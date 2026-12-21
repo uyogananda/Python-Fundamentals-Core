@@ -6,4 +6,4 @@ knowledge = {
 
 symptoms = ("fever", "cough")
 
-print(knowledge.get(symptoms, "Unknown"))
+print(knowledge.get(symptoms))

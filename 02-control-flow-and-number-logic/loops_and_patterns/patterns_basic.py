@@ -3,7 +3,7 @@ print("square pattern")
 n = 4
 for i in range(n):
     for j in range(n):
-        print("*", end=" ")
+        print("*",end=" ")
     print()
 
 print("right angle triangle pattern")
