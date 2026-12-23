@@ -1,0 +1,28 @@
+{
+    "university": "ABC University",
+    "students": [
+        {
+            "name": "John",
+            "course": "Computer Science"
+        },
+        {
+            "name": "Alice",
+            "course": "Mathematics"
+        }
+    ],
+    "courses": [
+        "Python",
+        "Java",
+        "Data Science"
+    ],
+    "teachers": [
+        {
+            "name": "Mr. Kumar",
+            "subject": "Python"
+        },
+        {
+            "name": "Ms. Priya",
+            "subject": "Mathematics"
+        }
+    ]
+}

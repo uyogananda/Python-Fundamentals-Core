@@ -1,0 +1,52 @@
+[
+    {
+        "name": "John",
+        "age": 20,
+        "city": "Chennai"
+    },
+    {
+        "name": "Alice",
+        "age": 21,
+        "city": "Chennai"
+    },
+    {
+        "name": "Bob",
+        "age": 22,
+        "city": "Bangalore"
+    },
+    {
+        "name": "David",
+        "age": 20,
+        "city": "Mumbai"
+    },
+    {
+        "name": "Emma",
+        "age": 23,
+        "city": "Delhi"
+    },
+    {
+        "name": "Frank",
+        "age": 21,
+        "city": "Pune"
+    },
+    {
+        "name": "Grace",
+        "age": 22,
+        "city": "Kolkata"
+    },
+    {
+        "name": "Henry",
+        "age": 20,
+        "city": "Chennai"
+    },
+    {
+        "name": "Ivy",
+        "age": 24,
+        "city": "Hyderabad"
+    },
+    {
+        "name": "Jack",
+        "age": 21,
+        "city": "Bangalore"
+    }
+]
